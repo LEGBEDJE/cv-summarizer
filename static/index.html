@@ -1,0 +1,25 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV Summarizer</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>CV Summarizer</h1>
+        <form id="cv-form">
+            <label for="text">Paste your CV here:</label>
+            <textarea id="text" name="text" rows="10" required></textarea>
+            <button type="submit">Summarize</button>
+        </form>
+        <div id="result">
+            <h2>Summary:</h2>
+            <pre id="summary"></pre>
+        </div>
+    </div>
+    <script src="/static/script.js"></script>
+</body>
+</html>
